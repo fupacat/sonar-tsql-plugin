@@ -59,7 +59,7 @@
         <sonar-maven.version>5.8.0.7211</sonar-maven.version>
         <junit.version>6.1.3</junit.version>
         <assertj.version>3.27.7</assertj.version>
-        <mockito.version>5.24.0</mockito.version>
+        <mockito.version>5.25.0</mockito.version>
         <argLine></argLine>
 
         <!-- SonarQube / SonarCloud configuration -->
